@@ -1,0 +1,5 @@
+venv/
+*.csv
+.claude/
+__pycache__/
+*.pyc
